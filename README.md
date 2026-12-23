@@ -434,6 +434,7 @@ VMware's KubeAcademy has been retired ([notice](https://kube.academy/retirement)
 - [Stilian Stoilov](https://www.linkedin.com/in/stilian-stoilov-379972a9/) [practice questions](https://github.com/StenlyTU/K8s-training-official) - 50+ tasks with increasing difficulty.
 - [Killercoda in-browser CKA Playground and Challenges](https://killercoda.com/killer-shell-cka) - FREE
 - [Prepium in-browser CKA labs](https://prepium.sh/cka) - graded tasks on a real cluster (kind); 6 labs free with an account, the other labs and the timed mocks are paid
+- [SnowOps Labs](https://labs.snowops.net) - open-source lab for the Troubleshooting domain: breaks a local k3d cluster with real faults (CrashLoopBackOff, DNS, OOMKilled, missing Secret keys) and checks your fix - FREE
 # Quick review material
 
 - [Kubernetes docs - kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
