@@ -433,6 +433,7 @@ VMware's KubeAcademy has been retired ([notice](https://kube.academy/retirement)
 - Duffie Cooly hands-on CKA lab [notes](https://hackmd.io/@mauilion/cka-lab) using KinD (the accompanying k8s.work video is no longer hosted)
 - [Stilian Stoilov](https://www.linkedin.com/in/stilian-stoilov-379972a9/) [practice questions](https://github.com/StenlyTU/K8s-training-official) - 50+ tasks with increasing difficulty.
 - [Killercoda in-browser CKA Playground and Challenges](https://killercoda.com/killer-shell-cka) - FREE
+- [KubernetesTrainer in-browser CKA simulator](https://kubernetestrainer.com/cka/) - a simulated kubeadm cluster with CKA scenarios, a timed mock exam and troubleshooting challenges; free tier, Premium is paid
 - [Prepium in-browser CKA labs](https://prepium.sh/cka) - graded tasks on a real cluster (kind); 6 labs free with an account, the other labs and the timed mocks are paid
 # Quick review material
 
