@@ -433,10 +433,12 @@ VMware's KubeAcademy has been retired ([notice](https://kube.academy/retirement)
 - Duffie Cooly hands-on CKA lab [notes](https://hackmd.io/@mauilion/cka-lab) using KinD (the accompanying k8s.work video is no longer hosted)
 - [Stilian Stoilov](https://www.linkedin.com/in/stilian-stoilov-379972a9/) [practice questions](https://github.com/StenlyTU/K8s-training-official) - 50+ tasks with increasing difficulty.
 - [Killercoda in-browser CKA Playground and Challenges](https://killercoda.com/killer-shell-cka) - FREE
+- [Prepium in-browser CKA labs](https://prepium.sh/cka) - graded tasks on a real cluster (kind); 6 labs free with an account, the other labs and the timed mocks are paid
 - [SnowOps Labs](https://labs.snowops.net) - open-source lab for the Troubleshooting domain: breaks a local k3d cluster with real faults (CrashLoopBackOff, DNS, OOMKilled, missing Secret keys) and checks your fix - FREE
 # Quick review material
 
 - [Kubernetes docs - kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
+- [DailyDebian - kubectl cheat sheet (free PDF)](https://dailydebian.com/blogs/cheat-sheets/kubectl-cheat-sheet)
 # What's Next:
 - Learn more about Kubernetes core components from [Duffie Cooly](https://twitter.com/mauilion) [TGIK Grokking playlist](https://www.youtube.com/playlist?list=PL7bmigfV0EqS6WxgWlH-p4dhkfuwcZ6-E)
 - [CKAD Certified Kubernetes Application Developer](https://www.cncf.io/certification/ckad/)
