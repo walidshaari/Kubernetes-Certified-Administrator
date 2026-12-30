@@ -434,6 +434,7 @@ VMware's KubeAcademy has been retired ([notice](https://kube.academy/retirement)
 - [Stilian Stoilov](https://www.linkedin.com/in/stilian-stoilov-379972a9/) [practice questions](https://github.com/StenlyTU/K8s-training-official) - 50+ tasks with increasing difficulty.
 - [Killercoda in-browser CKA Playground and Challenges](https://killercoda.com/killer-shell-cka) - FREE
 - [Prepium in-browser CKA labs](https://prepium.sh/cka) - graded tasks on a real cluster (kind); 6 labs free with an account, the other labs and the timed mocks are paid
+- [OnCallReady CKA exam drilling](https://oncallready.dev/learn/cka-exam-drilling/) - exam-shaped kubectl tasks on a simulated cluster, graded on the state of the cluster; all lessons and the first lab are free, the other labs and the timed mocks are paid
 # Quick review material
 
 - [Kubernetes docs - kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
