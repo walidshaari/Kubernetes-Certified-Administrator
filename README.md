@@ -435,6 +435,7 @@ VMware's KubeAcademy has been retired ([notice](https://kube.academy/retirement)
 - [Killercoda in-browser CKA Playground and Challenges](https://killercoda.com/killer-shell-cka) - FREE
 - [Prepium in-browser CKA labs](https://prepium.sh/cka) - graded tasks on a real cluster (kind); 6 labs free with an account, the other labs and the timed mocks are paid
 - [CKA hands-on](https://itdrills.com/books/kubernetes-administration) - FREE day-by-day course on three VMs: kubeadm, upgrade 1.36 to 1.37, etcd backup and restore, broken-node troubleshooting and a timed practice exam; no account needed to read
+- [OnCallReady CKA exam drilling](https://oncallready.dev/learn/cka-exam-drilling/) - exam-shaped kubectl tasks on a simulated cluster, graded on the state of the cluster; all lessons and the first lab are free, the other labs and the timed mocks are paid
 # Quick review material
 
 - [Kubernetes docs - kubectl Quick Reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
